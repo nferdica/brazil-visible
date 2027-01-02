@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:42:07.835Z",
+  "updatedAt": "2027-01-02T05:45:44.975Z",
   "results": {
     "ftp://ftp.datasus.gov.br/dissemin/publicos/CNES": {
       "status": "ftp",
@@ -7,7 +7,7 @@
       "slugs": [
         "cnes"
       ],
-      "checkedAt": "2027-01-01T19:42:07.835Z"
+      "checkedAt": "2027-01-02T05:45:44.975Z"
     },
     "ftp://ftp.datasus.gov.br/dissemin/publicos/SIHSUS": {
       "status": "ftp",
@@ -15,7 +15,7 @@
       "slugs": [
         "sih"
       ],
-      "checkedAt": "2027-01-01T19:42:07.835Z"
+      "checkedAt": "2027-01-02T05:45:44.975Z"
     },
     "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM": {
       "status": "ftp",
@@ -23,7 +23,7 @@
       "slugs": [
         "sim"
       ],
-      "checkedAt": "2027-01-01T19:42:07.835Z"
+      "checkedAt": "2027-01-02T05:45:44.975Z"
     },
     "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN": {
       "status": "ftp",
@@ -31,7 +31,7 @@
       "slugs": [
         "sinan"
       ],
-      "checkedAt": "2027-01-01T19:42:07.835Z"
+      "checkedAt": "2027-01-02T05:45:44.975Z"
     },
     "ftp://ftp.datasus.gov.br/dissemin/publicos/SINASC": {
       "status": "ftp",
@@ -39,7 +39,7 @@
       "slugs": [
         "sinasc"
       ],
-      "checkedAt": "2027-01-01T19:42:07.835Z"
+      "checkedAt": "2027-01-02T05:45:44.975Z"
     },
     "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos": {
       "status": "online",
@@ -47,23 +47,7 @@
       "slugs": [
         "anp"
       ],
-      "checkedAt": "2027-01-01T19:42:08.639Z"
-    },
-    "https://www.gov.br/anvisa/pt-br/acessoainformacao/dadosabertos": {
-      "status": "online",
-      "code": 200,
-      "slugs": [
-        "anvisa"
-      ],
-      "checkedAt": "2027-01-01T19:42:08.857Z"
-    },
-    "https://www.gov.br/conecta/catalogo": {
-      "status": "online",
-      "code": 200,
-      "slugs": [
-        "siape"
-      ],
-      "checkedAt": "2027-01-01T19:42:09.636Z"
+      "checkedAt": "2027-01-02T05:45:46.104Z"
     },
     "https://www.anatel.gov.br/paineis/acessos": {
       "status": "online",
@@ -71,7 +55,23 @@
       "slugs": [
         "anatel"
       ],
-      "checkedAt": "2027-01-01T19:42:09.887Z"
+      "checkedAt": "2027-01-02T05:45:46.128Z"
+    },
+    "https://www.gov.br/anvisa/pt-br/acessoainformacao/dadosabertos": {
+      "status": "online",
+      "code": 200,
+      "slugs": [
+        "anvisa"
+      ],
+      "checkedAt": "2027-01-02T05:45:46.286Z"
+    },
+    "https://www.gov.br/conecta/catalogo": {
+      "status": "online",
+      "code": 200,
+      "slugs": [
+        "siape"
+      ],
+      "checkedAt": "2027-01-02T05:45:47.003Z"
     },
     "https://siorg.gov.br": {
       "status": "online",
@@ -79,7 +79,7 @@
       "slugs": [
         "siorg"
       ],
-      "checkedAt": "2027-01-01T19:42:10.339Z"
+      "checkedAt": "2027-01-02T05:45:47.411Z"
     },
     "https://cadin.pgfn.gov.br": {
       "status": "online",
@@ -87,7 +87,7 @@
       "slugs": [
         "cadin"
       ],
-      "checkedAt": "2027-01-01T19:42:11.316Z"
+      "checkedAt": "2027-01-02T05:45:47.524Z"
     },
     "https://dadosabertos.bcb.gov.br": {
       "status": "online",
@@ -102,15 +102,7 @@
         "sgs-pix",
         "sgs-reservas-internacionais"
       ],
-      "checkedAt": "2027-01-01T19:42:11.333Z"
-    },
-    "https://geosgb.sgb.gov.br": {
-      "status": "online",
-      "code": 200,
-      "slugs": [
-        "cprm-geologia"
-      ],
-      "checkedAt": "2027-01-01T19:42:11.653Z"
+      "checkedAt": "2027-01-02T05:45:47.822Z"
     },
     "https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR": {
       "status": "online",
@@ -118,7 +110,15 @@
       "slugs": [
         "ibge-geociencias"
       ],
-      "checkedAt": "2027-01-01T19:42:12.040Z"
+      "checkedAt": "2027-01-02T05:45:47.885Z"
+    },
+    "https://geosgb.sgb.gov.br": {
+      "status": "online",
+      "code": 200,
+      "slugs": [
+        "cprm-geologia"
+      ],
+      "checkedAt": "2027-01-02T05:45:48.251Z"
     },
     "https://www3.bcb.gov.br/ifdata": {
       "status": "offline",
@@ -126,15 +126,7 @@
       "slugs": [
         "ifdata"
       ],
-      "checkedAt": "2027-01-01T19:42:12.326Z"
-    },
-    "https://visualizador.inde.gov.br": {
-      "status": "online",
-      "code": 200,
-      "slugs": [
-        "inde"
-      ],
-      "checkedAt": "2027-01-01T19:42:13.124Z"
+      "checkedAt": "2027-01-02T05:45:48.613Z"
     },
     "https://acervofundiario.incra.gov.br": {
       "status": "offline",
@@ -142,7 +134,15 @@
       "slugs": [
         "incra-fundiario"
       ],
-      "checkedAt": "2027-01-01T19:42:13.165Z"
+      "checkedAt": "2027-01-02T05:45:48.929Z"
+    },
+    "https://visualizador.inde.gov.br": {
+      "status": "online",
+      "code": 200,
+      "slugs": [
+        "inde"
+      ],
+      "checkedAt": "2027-01-02T05:45:48.984Z"
     },
     "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-da-educacao-superior": {
       "status": "online",
@@ -150,7 +150,7 @@
       "slugs": [
         "censo-educacao-superior"
       ],
-      "checkedAt": "2027-01-01T19:42:13.365Z"
+      "checkedAt": "2027-01-02T05:45:49.165Z"
     },
     "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-escolar": {
       "status": "online",
@@ -158,15 +158,7 @@
       "slugs": [
         "censo-escolar"
       ],
-      "checkedAt": "2027-01-01T19:42:13.569Z"
-    },
-    "https://queridodiario.ok.org.br": {
-      "status": "online",
-      "code": 200,
-      "slugs": [
-        "does-estaduais"
-      ],
-      "checkedAt": "2027-01-01T19:42:13.621Z"
+      "checkedAt": "2027-01-02T05:45:49.339Z"
     },
     "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem": {
       "status": "online",
@@ -174,7 +166,15 @@
       "slugs": [
         "enem"
       ],
-      "checkedAt": "2027-01-01T19:42:13.765Z"
+      "checkedAt": "2027-01-02T05:45:49.510Z"
+    },
+    "https://queridodiario.ok.org.br": {
+      "status": "online",
+      "code": 200,
+      "slugs": [
+        "does-estaduais"
+      ],
+      "checkedAt": "2027-01-02T05:45:49.514Z"
     },
     "https://servicodados.ibge.gov.br/api/v3/agregados": {
       "status": "online",
@@ -185,7 +185,7 @@
         "pib-municipal",
         "pnad-continua"
       ],
-      "checkedAt": "2027-01-01T19:42:13.979Z"
+      "checkedAt": "2027-01-02T05:45:49.844Z"
     },
     "https://www.gov.br/anac/pt-br/assuntos/dados-e-estatisticas": {
       "status": "online",
@@ -193,7 +193,7 @@
       "slugs": [
         "anac-aviacao"
       ],
-      "checkedAt": "2027-01-01T19:42:14.170Z"
+      "checkedAt": "2027-01-02T05:45:50.007Z"
     },
     "http://www.dgi.inpe.br/catalogo": {
       "status": "online",
@@ -201,15 +201,7 @@
       "slugs": [
         "inpe-satelite"
       ],
-      "checkedAt": "2027-01-01T19:42:15.326Z"
-    },
-    "https://www.fnde.gov.br/dadosabertos/dataset": {
-      "status": "online",
-      "code": 200,
-      "slugs": [
-        "fnde-repasses"
-      ],
-      "checkedAt": "2027-01-01T19:42:15.498Z"
+      "checkedAt": "2027-01-02T05:45:50.366Z"
     },
     "https://www.in.gov.br": {
       "status": "online",
@@ -217,7 +209,15 @@
       "slugs": [
         "dou"
       ],
-      "checkedAt": "2027-01-01T19:42:15.564Z"
+      "checkedAt": "2027-01-02T05:45:50.592Z"
+    },
+    "https://www.fnde.gov.br/dadosabertos/dataset": {
+      "status": "online",
+      "code": 200,
+      "slugs": [
+        "fnde-repasses"
+      ],
+      "checkedAt": "2027-01-02T05:45:50.901Z"
     },
     "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/estatisticas-frota-de-veiculos-senatran": {
       "status": "online",
@@ -225,7 +225,7 @@
       "slugs": [
         "denatran-renavam"
       ],
-      "checkedAt": "2027-01-01T19:42:16.063Z"
+      "checkedAt": "2027-01-02T05:45:50.986Z"
     },
     "https://dados.gov.br/dados/conjuntos-dados/acidentes-de-transito-nas-rodovias-federais": {
       "status": "online",
@@ -233,7 +233,7 @@
       "slugs": [
         "prf-acidentes"
       ],
-      "checkedAt": "2027-01-01T19:42:16.087Z"
+      "checkedAt": "2027-01-02T05:45:51.315Z"
     },
     "https://dadosabertos.tse.jus.br": {
       "status": "online",
@@ -247,7 +247,7 @@
         "prestacao-contas",
         "resultados-eleitorais"
       ],
-      "checkedAt": "2027-01-01T19:42:16.418Z"
+      "checkedAt": "2027-01-02T05:45:51.576Z"
     },
     "https://dados.antt.gov.br": {
       "status": "offline",
@@ -255,7 +255,7 @@
       "slugs": [
         "antt-concessoes"
       ],
-      "checkedAt": "2027-01-01T19:42:17.211Z"
+      "checkedAt": "2027-01-02T05:45:52.583Z"
     },
     "http://www.ipeadata.gov.br/api": {
       "status": "online",
@@ -263,7 +263,7 @@
       "slugs": [
         "ipeadata"
       ],
-      "checkedAt": "2027-01-01T19:42:18.044Z"
+      "checkedAt": "2027-01-02T05:45:52.844Z"
     },
     "http://terrabrasilis.dpi.inpe.br": {
       "status": "online",
@@ -272,23 +272,7 @@
         "deter",
         "prodes"
       ],
-      "checkedAt": "2027-01-01T19:42:19.177Z"
-    },
-    "https://terrabrasilis.dpi.inpe.br/queimadas/bdqueimadas": {
-      "status": "online",
-      "code": 200,
-      "slugs": [
-        "focos-calor"
-      ],
-      "checkedAt": "2027-01-01T19:42:19.356Z"
-    },
-    "https://dadosabertos.ana.gov.br": {
-      "status": "online",
-      "code": 200,
-      "slugs": [
-        "recursos-hidricos"
-      ],
-      "checkedAt": "2027-01-01T19:42:19.785Z"
+      "checkedAt": "2027-01-02T05:45:54.023Z"
     },
     "https://servicos.ibama.gov.br": {
       "status": "offline",
@@ -296,15 +280,23 @@
       "slugs": [
         "ibama-infracoes"
       ],
-      "checkedAt": "2027-01-01T19:42:20.117Z"
+      "checkedAt": "2027-01-02T05:45:54.654Z"
     },
-    "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data": {
+    "https://terrabrasilis.dpi.inpe.br/queimadas/bdqueimadas": {
       "status": "online",
       "code": 200,
       "slugs": [
-        "b3-negociacoes"
+        "focos-calor"
       ],
-      "checkedAt": "2027-01-01T19:42:20.549Z"
+      "checkedAt": "2027-01-02T05:45:54.677Z"
+    },
+    "https://dadosabertos.ana.gov.br": {
+      "status": "online",
+      "code": 200,
+      "slugs": [
+        "recursos-hidricos"
+      ],
+      "checkedAt": "2027-01-02T05:45:55.071Z"
     },
     "https://www.gov.br/icmbio": {
       "status": "online",
@@ -312,15 +304,15 @@
       "slugs": [
         "unidades-conservacao"
       ],
-      "checkedAt": "2027-01-01T19:42:20.584Z"
+      "checkedAt": "2027-01-02T05:45:55.353Z"
     },
-    "https://dados.cvm.gov.br": {
+    "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data": {
       "status": "online",
       "code": 200,
       "slugs": [
-        "cvm-dfp-itr"
+        "b3-negociacoes"
       ],
-      "checkedAt": "2027-01-01T19:42:21.056Z"
+      "checkedAt": "2027-01-02T05:45:55.775Z"
     },
     "https://dados.cvm.gov.br/dataset/cia_aberta-doc-fre": {
       "status": "online",
@@ -328,7 +320,15 @@
       "slugs": [
         "cvm-administradores"
       ],
-      "checkedAt": "2027-01-01T19:42:21.438Z"
+      "checkedAt": "2027-01-02T05:45:56.113Z"
+    },
+    "https://dados.cvm.gov.br": {
+      "status": "online",
+      "code": 200,
+      "slugs": [
+        "cvm-dfp-itr"
+      ],
+      "checkedAt": "2027-01-02T05:45:56.201Z"
     },
     "https://dados.cvm.gov.br/dataset/cia_aberta-doc-fato_relevante": {
       "status": "offline",
@@ -336,7 +336,7 @@
       "slugs": [
         "cvm-fatos-relevantes"
       ],
-      "checkedAt": "2027-01-01T19:42:21.643Z"
+      "checkedAt": "2027-01-02T05:45:56.317Z"
     },
     "https://www.gov.br/ancine/pt-br/oca": {
       "status": "online",
@@ -344,7 +344,7 @@
       "slugs": [
         "ancine"
       ],
-      "checkedAt": "2027-01-01T19:42:21.947Z"
+      "checkedAt": "2027-01-02T05:45:56.903Z"
     },
     "https://web3.antaq.gov.br/ea/sense": {
       "status": "offline",
@@ -352,7 +352,7 @@
       "slugs": [
         "antaq"
       ],
-      "checkedAt": "2027-01-01T19:42:22.441Z"
+      "checkedAt": "2027-01-02T05:45:57.359Z"
     },
     "https://dadosabertos.ans.gov.br": {
       "status": "online",
@@ -360,7 +360,7 @@
       "slugs": [
         "ans"
       ],
-      "checkedAt": "2027-01-01T19:42:22.976Z"
+      "checkedAt": "2027-01-02T05:45:57.487Z"
     },
     "https://datajud-wiki.cnj.jus.br": {
       "status": "online",
@@ -368,7 +368,7 @@
       "slugs": [
         "datajud"
       ],
-      "checkedAt": "2027-01-01T19:42:23.879Z"
+      "checkedAt": "2027-01-02T05:45:58.341Z"
     },
     "https://justica-em-numeros.cnj.jus.br": {
       "status": "online",
@@ -376,7 +376,7 @@
       "slugs": [
         "justica-numeros"
       ],
-      "checkedAt": "2027-01-01T19:42:24.615Z"
+      "checkedAt": "2027-01-02T05:45:59.167Z"
     },
     "https://portalbnmp.cnj.jus.br": {
       "status": "offline",
@@ -384,7 +384,7 @@
       "slugs": [
         "bnmp"
       ],
-      "checkedAt": "2027-01-01T19:42:24.872Z"
+      "checkedAt": "2027-01-02T05:45:59.443Z"
     },
     "https://basedosdados.org": {
       "status": "online",
@@ -392,7 +392,7 @@
       "slugs": [
         "base-dos-dados"
       ],
-      "checkedAt": "2027-01-01T19:42:25.046Z"
+      "checkedAt": "2027-01-02T05:45:59.639Z"
     },
     "https://dados.gov.br/swagger-ui/index.html": {
       "status": "online",
@@ -400,7 +400,7 @@
       "slugs": [
         "portal-dados-abertos"
       ],
-      "checkedAt": "2027-01-01T19:42:25.579Z"
+      "checkedAt": "2027-01-02T05:46:00.061Z"
     },
     "https://api.portaldatransparencia.gov.br/swagger-ui/index.html": {
       "status": "online",
@@ -416,23 +416,7 @@
         "servidores-federais",
         "viagens-servico"
       ],
-      "checkedAt": "2027-01-01T19:42:26.304Z"
-    },
-    "https://sisbajud.cnj.jus.br": {
-      "status": "offline",
-      "code": 403,
-      "slugs": [
-        "sisbajud"
-      ],
-      "checkedAt": "2027-01-01T19:42:26.714Z"
-    },
-    "https://dados.gov.br/dados/conjuntos-dados/inss-beneficios-concedidos": {
-      "status": "online",
-      "code": 200,
-      "slugs": [
-        "beneficios-inss"
-      ],
-      "checkedAt": "2027-01-01T19:42:27.240Z"
+      "checkedAt": "2027-01-02T05:46:00.487Z"
     },
     "https://apidatalake.tesouro.gov.br/docs/sadipem": {
       "status": "online",
@@ -441,7 +425,23 @@
         "tesouro-transparente",
         "siafi"
       ],
-      "checkedAt": "2027-01-01T19:42:27.538Z"
+      "checkedAt": "2027-01-02T05:46:01.299Z"
+    },
+    "https://sisbajud.cnj.jus.br": {
+      "status": "offline",
+      "code": 403,
+      "slugs": [
+        "sisbajud"
+      ],
+      "checkedAt": "2027-01-02T05:46:01.386Z"
+    },
+    "https://dados.gov.br/dados/conjuntos-dados/inss-beneficios-concedidos": {
+      "status": "online",
+      "code": 200,
+      "slugs": [
+        "beneficios-inss"
+      ],
+      "checkedAt": "2027-01-02T05:46:01.702Z"
     },
     "https://www.gov.br/receitafederal/dados": {
       "status": "online",
@@ -452,7 +452,7 @@
         "qsa",
         "simples-nacional"
       ],
-      "checkedAt": "2027-01-01T19:42:27.741Z"
+      "checkedAt": "2027-01-02T05:46:01.871Z"
     },
     "https://www.gov.br/previc/pt-br/acesso-a-informacao/dados-abertos": {
       "status": "offline",
@@ -460,7 +460,7 @@
       "slugs": [
         "previc"
       ],
-      "checkedAt": "2027-01-01T19:42:27.930Z"
+      "checkedAt": "2027-01-02T05:46:01.976Z"
     },
     "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica": {
       "status": "online",
@@ -468,7 +468,7 @@
       "slugs": [
         "sinesp"
       ],
-      "checkedAt": "2027-01-01T19:42:28.135Z"
+      "checkedAt": "2027-01-02T05:46:02.150Z"
     },
     "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/entes": {
       "status": "online",
@@ -476,15 +476,7 @@
       "slugs": [
         "siconfi"
       ],
-      "checkedAt": "2027-01-01T19:42:28.166Z"
-    },
-    "https://www.gov.br/planejamento/pt-br/assuntos/orcamento": {
-      "status": "online",
-      "code": 200,
-      "slugs": [
-        "siop"
-      ],
-      "checkedAt": "2027-01-01T19:42:28.443Z"
+      "checkedAt": "2027-01-02T05:46:02.160Z"
     },
     "http://tabnet.datasus.gov.br": {
       "status": "online",
@@ -492,7 +484,15 @@
       "slugs": [
         "tabnet"
       ],
-      "checkedAt": "2027-01-01T19:42:28.924Z"
+      "checkedAt": "2027-01-02T05:46:02.333Z"
+    },
+    "https://www.gov.br/planejamento/pt-br/assuntos/orcamento": {
+      "status": "online",
+      "code": 200,
+      "slugs": [
+        "siop"
+      ],
+      "checkedAt": "2027-01-02T05:46:02.622Z"
     },
     "https://bi.mte.gov.br/bgcaged": {
       "status": "online",
@@ -501,7 +501,7 @@
         "caged",
         "rais"
       ],
-      "checkedAt": "2027-01-01T19:42:32.017Z"
+      "checkedAt": "2027-01-02T05:46:05.638Z"
     },
     "https://dadosabertos.aneel.gov.br": {
       "status": "offline",
@@ -509,7 +509,7 @@
       "slugs": [
         "aneel"
       ],
-      "checkedAt": "2027-01-01T19:42:37.874Z"
+      "checkedAt": "2027-01-02T05:46:14.996Z"
     },
     "https://servicos.dnit.gov.br/dadosabertos": {
       "status": "offline",
@@ -517,7 +517,7 @@
       "slugs": [
         "dnit-malha-rodoviaria"
       ],
-      "checkedAt": "2027-01-01T19:42:45.500Z"
+      "checkedAt": "2027-01-02T05:46:20.591Z"
     },
     "https://www.car.gov.br": {
       "status": "offline",
@@ -525,7 +525,7 @@
       "slugs": [
         "car"
       ],
-      "checkedAt": "2027-01-01T19:42:46.419Z"
+      "checkedAt": "2027-01-02T05:46:21.576Z"
     }
   }
 }
